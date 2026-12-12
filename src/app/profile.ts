@@ -2,6 +2,11 @@ export const github = "https://github.com/lavankumargajula9";
 export const resume = github + "/lavankumargajula9/blob/main/RESUME.md";
 export const projects = [
   [
+    "Fashion Studio",
+    "lavankumargajula9/tree/main/fashion-studio",
+    "Preview a masked ComfyUI edit through FastAPI, switch lighting presets and inspect how the graph protects the original sneaker pixels.",
+  ],
+  [
     "FitExpert",
     "fitexpert",
     "See how a return policy changes the sizing recommendation for the same garment and measurements.",
@@ -28,19 +33,19 @@ export const experience = [
     "Complex NTWRK",
     "May – Aug 2026",
     "Senior Applied AI Engineer",
-    "I connected ComfyUI to an editorial CMS for sneaker imagery, tested source support for generated drafts and automated documentation for 476 dbt semantic views.",
+    "I connected ComfyUI to an editorial CMS for sneaker imagery, tested source support for generated drafts and automated documentation for dbt semantic views.",
   ],
   [
     "Lara Design",
     "Dec 2024 – Apr 2026",
     "Lead Data Engineer / Forward Deployed Engineer",
-    "I integrated Shopify and WhatsApp for return questions and kept refund decisions with staff. Manual support work fell by 35%.",
+    "I integrated Shopify and WhatsApp for return questions and kept refund decisions with staff.",
   ],
   [
     "Infosys",
     "Sep 2021 – Oct 2022",
     "Data Engineer / Infrastructure Engineer",
-    "I integrated more than 200 healthcare data sources into pipelines processing over 5 TB daily.",
+    "I integrated healthcare data sources and added reconciliation checks to the ingestion pipelines.",
   ],
   [
     "Manotech",
