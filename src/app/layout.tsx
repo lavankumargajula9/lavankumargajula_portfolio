@@ -1,17 +1,34 @@
-import type { Metadata } from 'next'
-import './globals.css'
+import Link from "next/link";
+import "./globals.css";
+import { resume } from "./profile";
 
-export const metadata: Metadata = {
-  title: 'Lavan Kumar Gajula - Senior Data Engineer',
-  description: 'Professional portfolio of Lavan Kumar Gajula, Senior Data Engineer specializing in AWS and data warehousing.',
-}
+export const metadata = {
+  title: "Lavan Kumar Gajula | Applied AI Engineer",
+  description:
+    "Public projects in AI evaluation, fashion technology and data quality.",
+};
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className="bg-white dark:bg-slate-900 text-slate-900 dark:text-white">
-        {children}
+      <body>
+        <header>
+          <Link href="/">Lavan Kumar Gajula</Link>
+          <nav aria-label="Main">
+            {["projects", "experience", "skills", "about", "contact"].map(
+              (page) => (
+                <Link key={page} href={"/" + page}>
+                  {page}
+                </Link>
+              ),
+            )}
+          </nav>
+        </header>
+        <main>{children}</main>
+        <footer>
+          Las Vegas, NV <a href={resume}>Full résumé ↗</a>
+        </footer>
       </body>
     </html>
-  )
+  );
 }
